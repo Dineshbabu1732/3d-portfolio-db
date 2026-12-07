@@ -1,10 +1,8 @@
-import { meta, shopify, starbucks, tesla } from "../assets/images";
 import {
     car,
     contact,
     css,
     estate,
-    express,
     figma,
     git,
     github,
@@ -14,7 +12,6 @@ import {
     linkedin,
     mongodb,
     motion,
-    mui,
     nextjs,
     nodejs,
     photoshop,
@@ -22,149 +19,91 @@ import {
     pricewise,
     react,
     redux,
-    sass,
     snapgram,
-    summiz,
     tailwindcss,
     threads,
     typescript
 } from "../assets/icons";
 
+// Skills without an icon file show a short text badge instead (`short`).
 export const skills = [
-    {
-        imageUrl: css,
-        name: "CSS",
-        type: "Frontend",
-    },
-    {
-        imageUrl: figma,
-        name: "Figma",
-        type: "UI/UX",
-    },
-    {
-        imageUrl: git,
-        name: "Git",
-        type: "Version Control",
-    },
-    {
-        imageUrl: github,
-        name: "GitHub",
-        type: "Version Control",
-    },
-    {
-        imageUrl: html,
-        name: "HTML",
-        type: "Frontend",
-    },
-    {
-        imageUrl: javascript,
-        name: "JavaScript",
-        type: "Frontend",
-    },
-    {
-        imageUrl: mongodb,
-        name: "MongoDB",
-        type: "Database",
-    },
-    {
-        imageUrl: photoshop,
-        name: "Photoshop",
-        type: "Graphic Design",
-    },
-    {
-        imageUrl: illustrator,
-        name: "Illustrator",
-        type: "Graphic Design",
-    },
-    {
-        imageUrl: nextjs,
-        name: "Next.js",
-        type: "Frontend",
-    },
-    {
-        imageUrl: nodejs,
-        name: "Node.js",
-        type: "Backend",
-    },
-    {
-        imageUrl: react,
-        name: "React",
-        type: "Frontend",
-    },
-    {
-        imageUrl: redux,
-        name: "Redux",
-        type: "State Management",
-    },
-    {
-        imageUrl: premierpro,
-        name: "Premier Pro",
-        type: "Video Editing",
-    },
-    {
-        imageUrl: tailwindcss,
-        name: "Tailwind CSS",
-        type: "Frontend",
-    },
-    {
-        imageUrl: typescript,
-        name: "TypeScript",
-        type: "Frontend",
-    }
+    { imageUrl: react, name: "React", type: "Frontend" },
+    { imageUrl: nextjs, name: "Next.js", type: "Frontend" },
+    { imageUrl: typescript, name: "TypeScript", type: "Frontend" },
+    { imageUrl: javascript, name: "JavaScript", type: "Frontend" },
+    { short: "3JS", name: "Three.js / WebGL", type: "3D" },
+    { imageUrl: tailwindcss, name: "Tailwind CSS", type: "Frontend" },
+    { imageUrl: html, name: "HTML", type: "Frontend" },
+    { imageUrl: css, name: "CSS", type: "Frontend" },
+    { imageUrl: redux, name: "Redux", type: "State Management" },
+    { imageUrl: nodejs, name: "Node.js", type: "Backend" },
+    { imageUrl: mongodb, name: "MongoDB", type: "Database" },
+    { short: "SB", name: "Supabase", type: "Backend" },
+    { short: "RN", name: "React Native & Expo", type: "Mobile" },
+    { short: "GD", name: "Godot Engine", type: "3D Apps" },
+    { short: "BL", name: "Blender", type: "3D" },
+    { imageUrl: figma, name: "Figma", type: "UI/UX" },
+    { imageUrl: photoshop, name: "Photoshop", type: "Graphic Design" },
+    { imageUrl: illustrator, name: "Illustrator", type: "Graphic Design" },
+    { imageUrl: premierpro, name: "Premiere Pro", type: "Video Editing" },
+    { short: "AE", name: "After Effects", type: "Motion" },
+    { short: "CC", name: "Claude Code", type: "Agentic Engineering" },
+    { imageUrl: git, name: "Git", type: "Version Control" },
+    { imageUrl: github, name: "GitHub", type: "Version Control" },
 ];
 
 export const experiences = [
     {
-        title: "React.js Developer",
-        company_name: "Starbucks",
-        icon: starbucks,
+        title: "Creative Technologist",
+        company_name: "Aucust Inc. · Dubai, UAE",
+        initials: "AU",
         iconBg: "#accbe1",
-        date: "March 2020 - April 2021",
+        date: "Jul 2024 - Present",
         points: [
-            "Developing and maintaining web applications using React.js and other related technologies.",
-            "Collaborating with cross-functional teams including designers, product managers, and other developers to create high-quality products.",
-            "Implementing responsive design and ensuring cross-browser compatibility.",
-            "Participating in code reviews and providing constructive feedback to other developers.",
+            "Independently plan, design and build client-facing web, mobile and 3D products end-to-end, from concept through store and web deployment, using the MERN stack, Three.js, React Native/Expo and Godot.",
+            "Introduced agentic engineering at Aucust: every product runs through an AI-SDLC workflow in Claude Code (scope → spec → build → test → verify → review), with custom skills, subagents and MCP integrations.",
+            "Built and shipped native iOS and Android apps, including a Godot 3D configurator on the App Store and an internal field-operations app for Pro Shield Films.",
+            "Built studio.aucust.com, a real-time 3D configurator platform for marine and automotive brands, used in client pitches and demo films.",
+            "Lead creative and technical execution across graphic design, UI/UX and AI-assisted motion content with Premiere Pro, After Effects, Blender and Magnific AI.",
         ],
     },
     {
-        title: "React Native Developer",
-        company_name: "Tesla",
-        icon: tesla,
+        title: "UI/UX Designer | Front-End Developer",
+        company_name: "Yuvaasoft Technologies · Coimbatore, India",
+        initials: "YS",
         iconBg: "#fbc3bc",
-        date: "Jan 2021 - Feb 2022",
+        date: "Jun 2022 - May 2024",
         points: [
-            "Developing and maintaining web applications using React.js and other related technologies.",
-            "Collaborating with cross-functional teams including designers, product managers, and other developers to create high-quality products.",
-            "Implementing responsive design and ensuring cross-browser compatibility.",
-            "Participating in code reviews and providing constructive feedback to other developers.",
+            "Designed user interfaces for web and product applications, producing mockups, wireframes and visual assets in Photoshop and Illustrator.",
+            "Built front-end components from design to code, bridging UI/UX design and functional development.",
+            "Designed and developed YuvaaSpace, an internal HR and operations platform (attendance, tasks, leave requests, leaderboards) used daily by a 19-person team.",
         ],
     },
+];
+
+export const education = [
     {
-        title: "Web Developer",
-        company_name: "Shopify",
-        icon: shopify,
-        iconBg: "#b7e4c7",
-        date: "Jan 2022 - Jan 2023",
-        points: [
-            "Developing and maintaining web applications using React.js and other related technologies.",
-            "Collaborating with cross-functional teams including designers, product managers, and other developers to create high-quality products.",
-            "Implementing responsive design and ensuring cross-browser compatibility.",
-            "Participating in code reviews and providing constructive feedback to other developers.",
-        ],
+        title: "MBA",
+        place: "Bharathidasan University",
+        date: "In progress",
     },
     {
-        title: "Full stack Developer",
-        company_name: "Meta",
-        icon: meta,
-        iconBg: "#a2d2ff",
-        date: "Jan 2023 - Present",
-        points: [
-            "Developing and maintaining web applications using React.js and other related technologies.",
-            "Collaborating with cross-functional teams including designers, product managers, and other developers to create high-quality products.",
-            "Implementing responsive design and ensuring cross-browser compatibility.",
-            "Participating in code reviews and providing constructive feedback to other developers.",
-        ],
+        title: "B.E., Electrical and Electronics Engineering",
+        place: "K. Ramakrishnan College of Technology",
+        date: "Apr 2016 - Apr 2020",
+    },
+];
+
+export const certifications = [
+    {
+        title: "Google AI Professional Certificate",
+        place: "Google",
+        date: "Jul 2026",
+    },
+    {
+        title: "The AI Engineer Course 2026: Complete AI Engineer Bootcamp",
+        place: "Udemy",
+        date: "Sep 2026",
     },
 ];
 
@@ -177,56 +116,55 @@ export const socialLinks = [
     {
         name: 'GitHub',
         iconUrl: github,
-        link: 'https://github.com/YourGitHubUsername',
+        link: 'https://github.com/Dineshbabu1732',
     },
     {
         name: 'LinkedIn',
         iconUrl: linkedin,
-        link: 'https://www.linkedin.com/in/YourLinkedInUsername',
+        link: 'https://www.linkedin.com/in/dineshbabu369',
     }
 ];
 
+// `link` is optional: projects without a public URL show no "Live Link".
 export const projects = [
     {
-        iconUrl: pricewise,
-        theme: 'btn-back-red',
-        name: 'Amazon Price Tracker',
-        description: 'Developed a web application that tracks and notifies users of price changes for products on Amazon, helping users find the best deals.',
-        link: 'https://github.com/adrianhajdin/pricewise',
+        iconUrl: car,
+        theme: 'btn-back-blue',
+        name: 'Aucust Studio: 3D Configurator',
+        description: 'A real-time Three.js configurator for yacht and car brands: live paint, film, wrap and interior finish changes, 360° interior views and studio-quality pre-rendered scenes.',
+        link: 'https://studio.aucust.com',
+    },
+    {
+        iconUrl: motion,
+        theme: 'btn-back-black',
+        name: '3D Car Configurator App',
+        description: 'A native 3D car configurator built in Godot for previewing PPF, wraps, wheels and window tint. Exported to iOS and Android and published on the App Store.',
     },
     {
         iconUrl: threads,
         theme: 'btn-back-green',
-        name: 'Full Stack Threads Clone',
-        description: 'Created a full-stack replica of the popular discussion platform "Threads," enabling users to post and engage in threaded conversations.',
-        link: 'https://github.com/adrianhajdin/threads',
+        name: 'Pro Shield Team: Staff App',
+        description: 'An iOS and Android field-operations app (Expo, Supabase): job scheduling, GPS time clock, timesheets, quotes, invoices, warranty PDFs, push notifications and offline sync, with role permissions enforced by row-level security.',
     },
     {
-        iconUrl: car,
-        theme: 'btn-back-blue',
-        name: 'Car Finding App',
-        description: 'Designed and built a mobile app for finding and comparing cars on the market, streamlining the car-buying process.',
-        link: 'https://github.com/adrianhajdin/project_next13_car_showcase',
+        iconUrl: pricewise,
+        theme: 'btn-back-red',
+        name: 'ProShield Films: E-Commerce',
+        description: 'The core Next.js shop for a UAE automotive film brand (PPF, vinyl wrap, window tint): product catalog with colour and finish variants, shop-by-industry navigation and checkout.',
+        link: 'https://proshieldfilms.com',
     },
     {
         iconUrl: snapgram,
         theme: 'btn-back-pink',
-        name: 'Full Stack Instagram Clone',
-        description: 'Built a complete clone of Instagram, allowing users to share photos and connect with friends in a familiar social media environment.',
-        link: 'https://github.com/adrianhajdin/social_media_app',
+        name: 'Vinyl Graph: Design Marketplace',
+        description: 'A Next.js marketplace for custom vehicle wrap designs and decals, with a design library, custom-design requests, print-ready file handling and an installer directory.',
+        link: 'https://vinylgraph.com',
     },
     {
         iconUrl: estate,
-        theme: 'btn-back-black',
-        name: 'Real-Estate Application',
-        description: 'Developed a web application for real estate listings, facilitating property searches and connecting buyers with sellers.',
-        link: 'https://github.com/adrianhajdin/projects_realestate',
-    },
-    {
-        iconUrl: summiz,
         theme: 'btn-back-yellow',
-        name: 'AI Summarizer Application',
-        description: 'App that leverages AI to automatically generate concise & informative summaries from lengthy text content, or blogs.',
-        link: 'https://github.com/adrianhajdin/project_ai_summarizer',
-    }
+        name: 'Valor Boats: Brand Website',
+        description: 'An interactive React.js website for a marine brand, using motion and animation for an immersive brand presentation.',
+        link: 'https://valorboats.com',
+    },
 ];

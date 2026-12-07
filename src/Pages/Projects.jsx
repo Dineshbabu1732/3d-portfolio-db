@@ -1,6 +1,5 @@
 import React from "react";
 import { projects } from "../constants";
-import { Link } from "react-router-dom";
 import { arrow } from "../assets/icons";
 import CTA from "../Components/CTA";
 
@@ -15,9 +14,8 @@ const Projects = () => {
       </h1>
       <div className="mt-5 flex flex-col gap-3 text-slate-500">
         <p>
-          I've embarked on numerous projects throughout the years, but these are
-          the ones I hold closest to my heart. Many of them are open-source,
-          Your collaboration is highly valued
+          A selection of products I've designed and built end-to-end, from
+          real-time 3D configurators to mobile apps and e-commerce platforms.
         </p>
       </div>
       <div className="flex flex-wrap my-20 gap-16">
@@ -36,13 +34,15 @@ const Projects = () => {
             <div className="mt-5 flex flex-col">
              <h4 className="text-2xl font-poppins font-semibold">{project.name}</h4> 
              <p className="mt-2 text-slate-500">{project.description}</p>
-             <div className="mt-5 flex items-center gap-2 font-poppins">
-              <Link to={project.link}
-              target='_blank' rel='noopener noreferrer' className="font-semibold text-blue-600">
-                Live Link
-              </Link>
-              <img src={arrow} alt="arrow" className="w-4 h-4 object-contain" />
-             </div>
+             {project.link && (
+              <div className="mt-5 flex items-center gap-2 font-poppins">
+                <a href={project.link}
+                target='_blank' rel='noopener noreferrer' className="font-semibold text-blue-600">
+                  Live Link
+                </a>
+                <img src={arrow} alt="arrow" className="w-4 h-4 object-contain" />
+              </div>
+             )}
             </div>
           </div>
         ))}
