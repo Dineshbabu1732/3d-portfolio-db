@@ -1,4 +1,13 @@
 import {
+    siBlender,
+    siClaude,
+    siExpo,
+    siGodotengine,
+    siSupabase,
+    siThreedotjs,
+} from "simple-icons";
+import {
+    aftereffects,
     car,
     contact,
     css,
@@ -25,29 +34,35 @@ import {
     typescript
 } from "../assets/icons";
 
-// Skills without an icon file show a short text badge instead (`short`).
+// Brand icons from the simple-icons package, turned into image URLs.
+const brandIcon = (icon) =>
+    `data:image/svg+xml;utf8,${encodeURIComponent(
+        icon.svg.replace("<svg ", `<svg fill="#${icon.hex}" `)
+    )}`;
+
+// Skills without an icon show a short text badge instead (`short`).
 export const skills = [
     { imageUrl: react, name: "React", type: "Frontend" },
     { imageUrl: nextjs, name: "Next.js", type: "Frontend" },
     { imageUrl: typescript, name: "TypeScript", type: "Frontend" },
     { imageUrl: javascript, name: "JavaScript", type: "Frontend" },
-    { short: "3JS", name: "Three.js / WebGL", type: "3D" },
+    { imageUrl: brandIcon(siThreedotjs), name: "Three.js / WebGL", type: "3D" },
     { imageUrl: tailwindcss, name: "Tailwind CSS", type: "Frontend" },
     { imageUrl: html, name: "HTML", type: "Frontend" },
     { imageUrl: css, name: "CSS", type: "Frontend" },
     { imageUrl: redux, name: "Redux", type: "State Management" },
     { imageUrl: nodejs, name: "Node.js", type: "Backend" },
     { imageUrl: mongodb, name: "MongoDB", type: "Database" },
-    { short: "SB", name: "Supabase", type: "Backend" },
-    { short: "RN", name: "React Native & Expo", type: "Mobile" },
-    { short: "GD", name: "Godot Engine", type: "3D Apps" },
-    { short: "BL", name: "Blender", type: "3D" },
+    { imageUrl: brandIcon(siSupabase), name: "Supabase", type: "Backend" },
+    { imageUrl: brandIcon(siExpo), name: "React Native & Expo", type: "Mobile" },
+    { imageUrl: brandIcon(siGodotengine), name: "Godot Engine", type: "3D Apps" },
+    { imageUrl: brandIcon(siBlender), name: "Blender", type: "3D" },
     { imageUrl: figma, name: "Figma", type: "UI/UX" },
     { imageUrl: photoshop, name: "Photoshop", type: "Graphic Design" },
     { imageUrl: illustrator, name: "Illustrator", type: "Graphic Design" },
     { imageUrl: premierpro, name: "Premiere Pro", type: "Video Editing" },
-    { short: "AE", name: "After Effects", type: "Motion" },
-    { short: "CC", name: "Claude Code", type: "Agentic Engineering" },
+    { imageUrl: aftereffects, name: "After Effects", type: "Motion" },
+    { imageUrl: brandIcon(siClaude), name: "Claude Code", type: "Agentic Engineering" },
     { imageUrl: git, name: "Git", type: "Version Control" },
     { imageUrl: github, name: "GitHub", type: "Version Control" },
 ];
