@@ -9,7 +9,7 @@ const HomeInfo = ({ currentStage }) => {
         Hi, I'm
         <span className="font-semibold mx-2 text-white">Dinesh Babu</span>
         👋👽
-        <br />A Passionate freelance Multimedia designer and Software engineer
+        <br />Creative Technologist & Agentic Engineer building web, mobile and 3D products
       </h1>
     );
 
@@ -17,9 +17,9 @@ const HomeInfo = ({ currentStage }) => {
     return (
       <div className="info-box">
         <p className="font-medium sm:text-xl text-center">
-          Multimedia Magic:
+          Creative Technologist at Aucust, Dubai:
           <br />
-          Immerse your audience with visually stunning designs.
+          design, 3D and code, from concept to launch.
         </p>
 
         <Link to="/about" className="bg-white neo-btn">
@@ -34,8 +34,8 @@ const HomeInfo = ({ currentStage }) => {
     return (
       <div className="info-box">
         <p className="font-medium text-center sm:text-xl">
-          Cutting-Edge Software Solutions: <br /> Elevate your digital
-          experience with powerful functionality.
+          3D configurators, mobile apps and e-commerce: <br /> shipped to the
+          web and the App Store.
         </p>
 
         <Link to="/projects" className="bg-white neo-btn">
@@ -50,8 +50,8 @@ const HomeInfo = ({ currentStage }) => {
     return (
       <div className="info-box">
         <p className="font-medium sm:text-xl text-center">
-          Tailored Solutions: <br /> Every project is a unique canvas, and I
-          craft solutions that fit perfectly.
+          Need a product built end-to-end? <br /> I plan, design and ship it
+          with an AI-powered workflow.
         </p>
 
         <Link to="/contact" className="bg-white neo-btn">
