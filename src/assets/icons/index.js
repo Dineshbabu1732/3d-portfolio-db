@@ -31,6 +31,7 @@ import indesign from './indesign-icon.svg'
 import premierpro from './premierpro.svg'
 import illustrator from './illustrator.svg'
 import photoshop from './photoshop.svg'
+import aftereffects from './aftereffects.svg'
 
 export {
     css,
@@ -65,5 +66,6 @@ export {
     indesign,
     premierpro,
     photoshop,
-    illustrator
+    illustrator,
+    aftereffects
 }
